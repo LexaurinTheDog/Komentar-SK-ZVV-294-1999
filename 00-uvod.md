@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 294/1999 Z. z. o zodpovednosti za škodu spôsobenú vadným výrobkom
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 242/2026 Z. z.; komentované znenie bolo účinné do 8. 12. 2026. Komentár zachytáva právny stav do tohto dňa.
+
 > **Téma:** Zákon č. 294/1999 Z. z. zakladá osobitný režim objektívnej zodpovednosti výrobcu za škodu spôsobenú vadným výrobkom. Poškodený nemusí preukazovať zavinenie výrobcu, ale len vadu výrobku, škodu a príčinnú súvislosť; výrobca sa zodpovednosti zbaví len z dôvodov, ktoré zákon taxatívne vymenúva. Zákon je osobitným predpisom vo vzťahu k Občianskemu zákonníku, ktorý sa uplatní subsidiárne.
 
 ## O tomto komentári
