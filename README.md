@@ -18,6 +18,6 @@ Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (zneni
 
 ## Licencia
 
-Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti, a nie je právnou radou.
+Tento komentár je licencovaný pod **Apache License 2.0** — pozri [LICENSE](LICENSE). Výkladový text © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je“, bez záruky správnosti či úplnosti, a nie je právnou radou.
 
 Ďalšie komentáre: https://github.com/LexaurinTheDog

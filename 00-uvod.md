@@ -37,6 +37,6 @@ Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a over
 
 ## Licencia a výhrada
 
-Komentár je licencovaný pod **Apache License 2.0**. Výkladový text © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je", bez záruky správnosti či úplnosti, a nie je právnou radou.
+Komentár je licencovaný pod **Apache License 2.0**. Výkladový text © 2026 Vojtěch Říha. Doslovné znenia zákona sú úradným dielom vylúčeným z autorskoprávnej ochrany. Komentár je poskytovaný „tak, ako je“, bez záruky správnosti či úplnosti, a nie je právnou radou.
 
 Ďalšie komentáre: https://github.com/LexaurinTheDog
